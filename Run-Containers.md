@@ -1,0 +1,12 @@
+OpenMVG and OpenMVS use incompatible Eigen versions. Need to use docker containers with volume mount.
+
+## Build images
+`sudo docker build . -t openmvs_run `
+
+`sudo docker build . -t openmvg_run`
+
+## Run containers
+
+`sudo docker run -it –rm -v /home/path/to/in:/tmp/in -v /home/path/to/out:/tmp/out openmvg_run`
+
+`sudo docker run -it –rm -v /home/path/to/in:/tmp/in -v /home/path/to/out:/tmp/out openmvg_run`
