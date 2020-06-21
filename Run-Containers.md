@@ -12,6 +12,11 @@ OpenMVG and OpenMVS use incompatible Eigen versions. Need to use docker containe
 `sudo docker run -it –rm -v /home/path/to/in:/tmp/in -v /home/path/to/out:/tmp/out openmvg_run`
 
 
+## Validate results
+
+If not accurate, check focal in mm
+https://answers.opencv.org/question/17076/conversion-focal-distance-from-mm-to-pixels/
+
 ## Export results
 To export results in obj format use the existing utility OpenMVS Viewer
 
