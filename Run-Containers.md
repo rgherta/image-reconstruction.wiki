@@ -14,4 +14,5 @@ OpenMVG and OpenMVS use incompatible Eigen versions. Need to use docker containe
 
 ## Export results
 To export results in obj format use the existing utility OpenMVS Viewer
+
 `Viewer -i scene_dense_mesh_refine_texture.ply -o export/myfile.obj --export-type obj --texture-lossless=true`
