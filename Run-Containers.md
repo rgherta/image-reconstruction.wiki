@@ -10,3 +10,8 @@ OpenMVG and OpenMVS use incompatible Eigen versions. Need to use docker containe
 `sudo docker run -it –rm -v /home/path/to/in:/tmp/in -v /home/path/to/out:/tmp/out openmvg_run`
 
 `sudo docker run -it –rm -v /home/path/to/in:/tmp/in -v /home/path/to/out:/tmp/out openmvg_run`
+
+
+## Export results
+To export results in obj format use the existing utility OpenMVS Viewer
+`Viewer -i scene_dense_mesh_refine_texture.ply -o export/myfile.obj --export-type obj --texture-lossless=true`
