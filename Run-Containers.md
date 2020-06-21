@@ -25,3 +25,5 @@ it will be 1.2 * max(width, height)
 To export results in obj format use the existing utility OpenMVS Viewer
 
 `Viewer -i scene_dense_mesh_refine_texture.ply -o export/myfile.obj --export-type obj --texture-lossless=true`
+
+or try to use TextureMesh --export-type obj
