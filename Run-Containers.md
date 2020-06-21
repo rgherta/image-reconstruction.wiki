@@ -17,6 +17,10 @@ OpenMVG and OpenMVS use incompatible Eigen versions. Need to use docker containe
 If not accurate, check focal in mm
 https://answers.opencv.org/question/17076/conversion-focal-distance-from-mm-to-pixels/
 
+According to https://github.com/openMVG/openMVG/wiki/OpenMVG-on-your-image-dataset
+
+it will be 1.2 * max(width, height)
+
 ## Export results
 To export results in obj format use the existing utility OpenMVS Viewer
 
