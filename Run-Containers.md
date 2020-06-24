@@ -7,7 +7,7 @@ OpenMVG and OpenMVS use incompatible Eigen versions. Need to use docker containe
 
 ## Run containers
 
-`sudo docker run -it –rm -v /home/path/to/in:/tmp/in -v /home/path/to/out:/tmp/out openmvg_run`
+`sudo docker run -it –rm -v /home/path/to/in:/tmp/in -v /home/path/to/out:/tmp/out -e CAMERA_FOCAL=VALUE openmvg_run`
 
 `sudo docker run -it –rm -v /home/path/to/in:/tmp/in -v /home/path/to/out:/tmp/out openmvs_run`
 
